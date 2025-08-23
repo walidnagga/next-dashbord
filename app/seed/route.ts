@@ -86,7 +86,7 @@ async function seedRevenue() {
       month VARCHAR(4) NOT NULL UNIQUE,
       revenue INT NOT NULL
     );
-  `;
+    `;
 
   const insertedRevenue = await Promise.all(
     revenue.map(
